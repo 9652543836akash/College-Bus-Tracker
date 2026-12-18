@@ -1,0 +1,78 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    background: #123b70;
+    color: white;
+    padding: 22px 15px;
+    text-align: center;
+}
+
+header h2 {
+    font-size: 23px;
+    margin-bottom: 7px;
+}
+
+header p {
+    font-size: 14px;
+}
+
+main {
+    padding: 16px;
+}
+
+.status {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+#map {
+    height: 380px;
+    width: 100%;
+    border-radius: 12px;
+    border: 2px solid #d1d5db;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+button {
+    flex: 1;
+    padding: 15px 8px;
+    border: none;
+    border-radius: 9px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+#startBtn {
+    background: #16a34a;
+}
+
+#stopBtn {
+    background: #dc2626;
+}
+
+#coordinates {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 14px;
+}
